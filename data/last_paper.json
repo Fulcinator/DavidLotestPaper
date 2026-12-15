@@ -1,8 +1,8 @@
 {
   "source": "arxiv",
-  "paperId": "2612.11858v2",
-  "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey",
-  "publicationDate": "2026-12-07",
-  "publishedAt": "2026-12-07T13:13:44Z",
-  "detectedAt": "2026-12-14T10:14:09Z"
+  "paperId": "2612.19722v1",
+  "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+  "publicationDate": "2026-12-12",
+  "publishedAt": "2026-12-12T07:17:04Z",
+  "detectedAt": "2026-12-15T07:57:12Z"
 }
