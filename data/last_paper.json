@@ -1,8 +1,8 @@
 {
   "source": "arxiv",
-  "paperId": "2612.19722v1",
-  "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
-  "publicationDate": "2026-12-12",
-  "publishedAt": "2026-12-12T07:17:04Z",
-  "detectedAt": "2026-12-15T07:57:12Z"
+  "paperId": "2612.28117v1",
+  "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+  "publicationDate": "2026-12-17",
+  "publishedAt": "2026-12-17T07:49:13Z",
+  "detectedAt": "2026-12-18T05:54:45Z"
 }
